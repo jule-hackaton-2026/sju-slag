@@ -1,0 +1,69 @@
+{
+  "prosjekt": "Kundeportal for fjernvarme",
+  "kunde": "Glitreheim Fjernvarme AS",
+  "prosjektleder": "Bjørn Bjelland",
+  "kundens_kontakt": "Marit Granstrøm <marit.granstrom@glitreheim.example>",
+  "milepæler": [
+    {
+      "id": "M1",
+      "navn": "Testmiljø og innlogging",
+      "planlagt": "2026-03-31",
+      "status": "levert",
+      "levert": "2026-03-27",
+      "oppdatert": "2026-03-30",
+      "inngår": ["Testmiljø", "Innlogging med BankID"]
+    },
+    {
+      "id": "M2",
+      "navn": "Go-live, første versjon",
+      "planlagt": "2026-08-17",
+      "status": "levert",
+      "levert": "2026-08-17",
+      "oppdatert": "2026-08-18",
+      "inngår": ["Forbruksgraf per time, dag og måned", "Mine avtaler", "Kontaktskjema til kundeservice"]
+    },
+    {
+      "id": "M3",
+      "navn": "Driftsvarsling",
+      "planlagt": "2026-09-15",
+      "status": "levert",
+      "levert": "2026-09-14",
+      "oppdatert": "2026-09-21",
+      "inngår": [
+        "Varsel på e-post ved driftsavbrudd",
+        "Varsel på SMS ved driftsavbrudd",
+        "Avbruddskart",
+        "Driftsoperatørrolle med tilgang til alle avbrudd"
+      ]
+    },
+    {
+      "id": "M4",
+      "navn": "Fakturaarkiv",
+      "planlagt": "2026-10-01",
+      "status": "i rute",
+      "levert": null,
+      "oppdatert": "2026-06-20",
+      "inngår": ["Fakturaer fem år tilbake", "Nedlasting som PDF", "Integrasjon mot økonomisystemet"]
+    },
+    {
+      "id": "M5",
+      "navn": "Selvbetjening 2",
+      "planlagt": "2027-03-15",
+      "status": "planlagt",
+      "levert": null,
+      "oppdatert": "2026-11-27",
+      "inngår": ["Flytting og eierskifte", "Endre fakturaadresse"],
+      "merknad": "Avhenger av budsjettet for 2027."
+    },
+    {
+      "id": "M6",
+      "navn": "Engelsk språkversjon",
+      "planlagt": "2027-04-30",
+      "status": "ikke startet",
+      "levert": null,
+      "oppdatert": "2026-06-20",
+      "inngår": ["Hele portalen på engelsk"],
+      "merknad": "Flyttet fra go-live etter statusmøtet 18. juni."
+    }
+  ]
+}

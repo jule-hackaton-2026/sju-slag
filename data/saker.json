@@ -1,0 +1,690 @@
+[
+  {
+    "id": "S-101",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Sett opp testmiljø",
+    "status": "løst",
+    "opprettet": "2026-03-13",
+    "oppdatert": "2026-03-27",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-03-27",
+        "fra": "Even Eikenes",
+        "tekst": "Testmiljøet er oppe. Tilgang sendt til Marit og Eirik."
+      }
+    ]
+  },
+  {
+    "id": "S-102",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Innlogging med BankID",
+    "status": "løst",
+    "opprettet": "2026-03-13",
+    "oppdatert": "2026-03-27",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-03-27",
+        "fra": "Tiril Tinde",
+        "tekst": "Virker i test. Følger med til go-live."
+      }
+    ]
+  },
+  {
+    "id": "S-103",
+    "kunde": "Glitrevik Fjernvarme AS",
+    "tittel": "Innlogging med BankID",
+    "status": "løst",
+    "opprettet": "2026-03-20",
+    "oppdatert": "2026-04-15",
+    "ansvarlig": "Jon Julsrud",
+    "meldt_av": "Torunn Rimfrost (Glitrevik)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-04-15",
+        "fra": "Jon Julsrud",
+        "tekst": "I produksjon."
+      }
+    ]
+  },
+  {
+    "id": "S-104",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Hull i timeserien ved overgang til sommertid",
+    "status": "løst",
+    "opprettet": "2026-03-30",
+    "oppdatert": "2026-04-02",
+    "ansvarlig": "Mads Mosegran",
+    "meldt_av": "Mads Mosegran",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-04-02",
+        "fra": "Mads Mosegran",
+        "tekst": "Rettet. Timen som mangler, vises som null."
+      }
+    ]
+  },
+  {
+    "id": "S-105",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Forbruksgraf per time, dag og måned",
+    "status": "løst",
+    "opprettet": "2026-04-01",
+    "oppdatert": "2026-08-10",
+    "ansvarlig": "Mads Mosegran",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-05-07",
+        "fra": "Mads Mosegran",
+        "tekst": "Vist i demo. Godt mottatt."
+      },
+      {
+        "dato": "2026-08-10",
+        "fra": "Mads Mosegran",
+        "tekst": "Ferdig, med sammenligning mot samme periode i fjor."
+      }
+    ]
+  },
+  {
+    "id": "S-106",
+    "kunde": "Glitrevik Fjernvarme AS",
+    "tittel": "SMS-varsel ved driftsavbrudd",
+    "status": "løst",
+    "opprettet": "2026-04-08",
+    "oppdatert": "2026-06-30",
+    "ansvarlig": "Jon Julsrud",
+    "meldt_av": "Torunn Rimfrost (Glitrevik)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-04-08",
+        "fra": "Torunn Rimfrost (Glitrevik)",
+        "tekst": "SMS til berørte kunder ved avbrudd, som vi hadde i den gamle løsningen."
+      },
+      {
+        "dato": "2026-06-30",
+        "fra": "Jon Julsrud",
+        "tekst": "Levert i produksjon. Glitrevik bruker sin egen SMS-avtale."
+      }
+    ]
+  },
+  {
+    "id": "S-107",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Varsel på SMS ved driftsavbrudd",
+    "status": "åpen",
+    "opprettet": "2026-04-17",
+    "oppdatert": "2026-11-18",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-04-17",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Skal være klart før fyringssesongen. E-postvarselet har egen sak."
+      },
+      {
+        "dato": "2026-06-24",
+        "fra": "Tiril Tinde",
+        "tekst": "Tilbud fra to SMS-leverandører. Venter på at innkjøp godkjenner avtalen."
+      },
+      {
+        "dato": "2026-08-20",
+        "fra": "Tiril Tinde",
+        "tekst": "Sending virker i test mot leverandørens sandkasse."
+      },
+      {
+        "dato": "2026-09-15",
+        "fra": "Tiril Tinde",
+        "tekst": "Ikke slått på i produksjon. Avtalen ligger fortsatt hos innkjøp."
+      },
+      {
+        "dato": "2026-11-18",
+        "fra": "Tiril Tinde",
+        "tekst": "Ikke noe nytt fra innkjøp. Purret igjen."
+      }
+    ]
+  },
+  {
+    "id": "S-108",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Mine avtaler",
+    "status": "løst",
+    "opprettet": "2026-04-20",
+    "oppdatert": "2026-08-05",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-08-05",
+        "fra": "Even Eikenes",
+        "tekst": "I produksjon før go-live."
+      }
+    ]
+  },
+  {
+    "id": "S-109",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Eksport av forbruk til Excel",
+    "status": "i arbeid",
+    "opprettet": "2026-05-08",
+    "oppdatert": "2026-11-30",
+    "ansvarlig": "Mads Mosegran",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-05-08",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Eirik ønsker CSV eller xlsx med time- og dagsverdier, for næringskundene."
+      },
+      {
+        "dato": "2026-10-05",
+        "fra": "Mads Mosegran",
+        "tekst": "Startet."
+      },
+      {
+        "dato": "2026-10-08",
+        "fra": "Mads Mosegran",
+        "tekst": "Satt på vent til en feil i tallgrunnlaget er rettet."
+      },
+      {
+        "dato": "2026-11-30",
+        "fra": "Mads Mosegran",
+        "tekst": "Fortsetter mot den rettede versjonen i test. Blir ikke ferdig før kodefrysen."
+      }
+    ]
+  },
+  {
+    "id": "S-110",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Kontaktskjema til kundeservice",
+    "status": "løst",
+    "opprettet": "2026-05-12",
+    "oppdatert": "2026-08-12",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-08-12",
+        "fra": "Tiril Tinde",
+        "tekst": "I produksjon. Henvendelsene går til kundeservice sin innboks, med tema."
+      }
+    ]
+  },
+  {
+    "id": "S-111",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Gjennomgang av universell utforming (WCAG 2.1 AA)",
+    "status": "avvist",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-07-02",
+    "ansvarlig": "Bjørn Bjelland",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-06-05",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Tatt opp av Eirik i workshopen 4. juni. Sjekker kontrakten."
+      },
+      {
+        "dato": "2026-06-26",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Ikke med i kontraktens omfang. Tas med Glitreheim som endringsønske."
+      },
+      {
+        "dato": "2026-07-02",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Lukker. Ikke i omfang."
+      }
+    ]
+  },
+  {
+    "id": "S-112",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Rolle: driftsoperatør med tilgang til alle avbrudd",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-09-04",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-05",
+        "fra": "Even Eikenes",
+        "tekst": "Egen rolle i portalen. Ser alle avbrudd og kan registrere nye."
+      },
+      {
+        "dato": "2026-09-04",
+        "fra": "Even Eikenes",
+        "tekst": "I produksjon. Tre brukere opprettet for driftssentralen."
+      }
+    ]
+  },
+  {
+    "id": "S-113",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Avbruddskart",
+    "status": "løst",
+    "opprettet": "2026-06-08",
+    "oppdatert": "2026-09-14",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-22",
+        "fra": "Even Eikenes",
+        "tekst": "Eksempeldata fra Per mottatt."
+      },
+      {
+        "dato": "2026-09-14",
+        "fra": "Even Eikenes",
+        "tekst": "I produksjon."
+      }
+    ]
+  },
+  {
+    "id": "S-114",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Varsel på e-post ved driftsavbrudd",
+    "status": "løst",
+    "opprettet": "2026-06-08",
+    "oppdatert": "2026-09-14",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-14",
+        "fra": "Tiril Tinde",
+        "tekst": "I produksjon. Testet sammen med driftssentralen."
+      }
+    ]
+  },
+  {
+    "id": "S-115",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Fakturaarkiv: integrasjon mot økonomisystemet",
+    "status": "i arbeid",
+    "opprettet": "2026-06-10",
+    "oppdatert": "2026-12-03",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-10",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Venter på API fra leverandøren av økonomisystemet."
+      },
+      {
+        "dato": "2026-08-27",
+        "fra": "Bjørn Bjelland",
+        "tekst": "API-et er forsinket til november. Ny dato for fakturaarkivet er 15. januar 2027, avtalt med Eirik."
+      },
+      {
+        "dato": "2026-11-12",
+        "fra": "Tiril Tinde",
+        "tekst": "API-et er kommet. Starter integrasjonen."
+      },
+      {
+        "dato": "2026-12-03",
+        "fra": "Tiril Tinde",
+        "tekst": "Halvveis. I rute."
+      }
+    ]
+  },
+  {
+    "id": "S-116",
+    "kunde": "Glitrevik Fjernvarme AS",
+    "tittel": "Eksport av forbruksdata til Excel",
+    "status": "løst",
+    "opprettet": "2026-06-15",
+    "oppdatert": "2026-09-18",
+    "ansvarlig": "Jon Julsrud",
+    "meldt_av": "Torunn Rimfrost (Glitrevik)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-15",
+        "fra": "Torunn Rimfrost (Glitrevik)",
+        "tekst": "Kan kundene få forbruket ut i Excel?"
+      },
+      {
+        "dato": "2026-09-18",
+        "fra": "Jon Julsrud",
+        "tekst": "Levert i produksjon."
+      }
+    ]
+  },
+  {
+    "id": "S-117",
+    "kunde": "Glitrevik Fjernvarme AS",
+    "tittel": "Engelsk språkversjon",
+    "status": "i arbeid",
+    "opprettet": "2026-07-01",
+    "oppdatert": "2026-11-20",
+    "ansvarlig": "Jon Julsrud",
+    "meldt_av": "Torunn Rimfrost (Glitrevik)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-07-01",
+        "fra": "Torunn Rimfrost (Glitrevik)",
+        "tekst": "Engelsk versjon før jul, takk."
+      },
+      {
+        "dato": "2026-11-20",
+        "fra": "Jon Julsrud",
+        "tekst": "Oversettelsen er ferdig. Testes nå."
+      }
+    ]
+  },
+  {
+    "id": "S-118",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Go-live-sjekkliste",
+    "status": "løst",
+    "opprettet": "2026-08-03",
+    "oppdatert": "2026-08-17",
+    "ansvarlig": "Bjørn Bjelland",
+    "meldt_av": "Bjørn Bjelland",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-08-17",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Alt grønt. Go-live."
+      }
+    ]
+  },
+  {
+    "id": "S-119",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Oppgradere Node til 22 i byggløpet",
+    "status": "løst",
+    "opprettet": "2026-08-24",
+    "oppdatert": "2026-08-26",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Even Eikenes",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-08-26",
+        "fra": "Even Eikenes",
+        "tekst": "Ferdig. Bygget går på halve tiden."
+      }
+    ]
+  },
+  {
+    "id": "S-120",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Logo og fargekoder til e-postmalene",
+    "status": "venter på kunde",
+    "opprettet": "2026-09-03",
+    "oppdatert": "2026-09-10",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Tiril Tinde",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-03",
+        "fra": "Tiril Tinde",
+        "tekst": "Trenger logo i SVG og fargekoder for e-postvarslene."
+      },
+      {
+        "dato": "2026-09-10",
+        "fra": "Tiril Tinde",
+        "tekst": "Purret Marit. Bruker standardmalen inntil videre."
+      }
+    ]
+  },
+  {
+    "id": "S-121",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Endre tekst på kontaktskjemaet",
+    "status": "løst",
+    "opprettet": "2026-09-22",
+    "oppdatert": "2026-09-24",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Anne Kanelberg (Glitreheim)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-22",
+        "fra": "Anne Kanelberg (Glitreheim)",
+        "tekst": "Ny tekst om svartid: «Vi svarer innen to virkedager.»"
+      },
+      {
+        "dato": "2026-09-24",
+        "fra": "Tiril Tinde",
+        "tekst": "Endret."
+      }
+    ]
+  },
+  {
+    "id": "S-122",
+    "kunde": "Glitrevik Fjernvarme AS",
+    "tittel": "Oppgradere kartkomponenten",
+    "status": "løst",
+    "opprettet": "2026-09-25",
+    "oppdatert": "2026-10-02",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Even Eikenes",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-02",
+        "fra": "Even Eikenes",
+        "tekst": "Oppgradert. Samme komponent som Glitreheim, begge er oppdatert."
+      }
+    ]
+  },
+  {
+    "id": "S-123",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Forbruksgrafen viser bare én måler for kunder med to",
+    "status": "i arbeid",
+    "opprettet": "2026-10-06",
+    "oppdatert": "2026-11-25",
+    "ansvarlig": "Mads Mosegran",
+    "meldt_av": "Mads Mosegran",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-10-06",
+        "fra": "Mads Mosegran",
+        "tekst": "Kunder med to målere på samme adresse får bare vist forbruket fra den ene. Fakturaene er riktige."
+      },
+      {
+        "dato": "2026-10-08",
+        "fra": "Bjørn Bjelland",
+        "tekst": "Meldes ikke til kunden før vi har en fiks og vet omfanget."
+      },
+      {
+        "dato": "2026-11-20",
+        "fra": "Even Eikenes",
+        "tekst": "312 berørte kunder."
+      },
+      {
+        "dato": "2026-11-25",
+        "fra": "Mads Mosegran",
+        "tekst": "Fiks i test. Produksjon etter kodefrysen."
+      }
+    ]
+  },
+  {
+    "id": "S-124",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Driftsoperatør: eksport av avbruddsloggen",
+    "status": "åpen",
+    "opprettet": "2026-10-14",
+    "oppdatert": "2026-10-14",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Per Vinterlid (Glitreheim)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-14",
+        "fra": "Per Vinterlid (Glitreheim)",
+        "tekst": "Vi trenger å hente ut loggen over avbrudd til årsrapporten."
+      }
+    ]
+  },
+  {
+    "id": "S-125",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Kan ikke logge inn med BankID på nettbrett",
+    "status": "løst",
+    "opprettet": "2026-10-15",
+    "oppdatert": "2026-10-21",
+    "ansvarlig": "Tiril Tinde",
+    "meldt_av": "Anne Kanelberg (Glitreheim)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-15",
+        "fra": "Anne Kanelberg (Glitreheim)",
+        "tekst": "To kunder får ikke logget inn på iPad."
+      },
+      {
+        "dato": "2026-10-21",
+        "fra": "Tiril Tinde",
+        "tekst": "Feil i BankID-oppsettet for nettbrett. Rettet."
+      }
+    ]
+  },
+  {
+    "id": "S-126",
+    "kunde": "Glitrevik Fjernvarme AS",
+    "tittel": "Logo mangler i PDF fra fakturaarkivet",
+    "status": "åpen",
+    "opprettet": "2026-10-28",
+    "oppdatert": "2026-11-05",
+    "ansvarlig": "Jon Julsrud",
+    "meldt_av": "Torunn Rimfrost (Glitrevik)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-28",
+        "fra": "Torunn Rimfrost (Glitrevik)",
+        "tekst": "PDF-ene fra fakturaarkivet mangler logo."
+      },
+      {
+        "dato": "2026-11-05",
+        "fra": "Jon Julsrud",
+        "tekst": "Ser på det."
+      }
+    ]
+  },
+  {
+    "id": "S-127",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Bytte sertifikat på testmiljøet",
+    "status": "løst",
+    "opprettet": "2026-11-02",
+    "oppdatert": "2026-11-03",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Even Eikenes",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-11-03",
+        "fra": "Even Eikenes",
+        "tekst": "Byttet."
+      }
+    ]
+  },
+  {
+    "id": "S-128",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Forsiden laster tregt på mobil",
+    "status": "åpen",
+    "opprettet": "2026-11-09",
+    "oppdatert": "2026-11-12",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Anne Kanelberg (Glitreheim)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-09",
+        "fra": "Anne Kanelberg (Glitreheim)",
+        "tekst": "Flere kunder klager på at forsiden bruker lang tid på mobil."
+      },
+      {
+        "dato": "2026-11-12",
+        "fra": "Even Eikenes",
+        "tekst": "Målt 4 til 6 sekunder på mobil over 4G. Forbruksgrafen lastes før resten av siden."
+      }
+    ]
+  },
+  {
+    "id": "S-129",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Feil postnummer i Mine avtaler for én kunde",
+    "status": "løst",
+    "opprettet": "2026-11-16",
+    "oppdatert": "2026-11-17",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Anne Kanelberg (Glitreheim)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-17",
+        "fra": "Even Eikenes",
+        "tekst": "Feilen lå i kundesystemet. Rettet der."
+      }
+    ]
+  },
+  {
+    "id": "S-130",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Oppdatere avhengigheter etter sikkerhetsvarsel",
+    "status": "åpen",
+    "opprettet": "2026-11-23",
+    "oppdatert": "2026-11-23",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Even Eikenes",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-11-23",
+        "fra": "Even Eikenes",
+        "tekst": "To avhengigheter med kjent sårbarhet, ingen av dem eksponert ut. Tas etter kodefrysen."
+      }
+    ]
+  },
+  {
+    "id": "S-131",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "tittel": "Banner om julestengt kundeservice",
+    "status": "åpen",
+    "opprettet": "2026-12-01",
+    "oppdatert": "2026-12-01",
+    "ansvarlig": "Even Eikenes",
+    "meldt_av": "Anne Kanelberg (Glitreheim)",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-12-01",
+        "fra": "Anne Kanelberg (Glitreheim)",
+        "tekst": "Kundeservice er stengt 24. til 27. desember og 31. desember til 1. januar. Kan vi få et banner på forsiden?"
+      }
+    ]
+  }
+]
