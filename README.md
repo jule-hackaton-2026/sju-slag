@@ -37,7 +37,14 @@ cd java                             # eller cd kotlin, med de samme kommandoene
 ./gradlew run --args="Møte med Glitreheim Fjernvarme om fakturaarkivet"
 ```
 
-Node 20.12 eller nyere, Python 3.10 eller nyere, eller JDK 21 eller nyere for Java og Kotlin (`./gradlew` laster ned Gradle selv). Alle fire har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
+```bash
+cd go
+go run ./sjekk
+go run .
+go run . "Møte med Glitreheim Fjernvarme om fakturaarkivet"
+```
+
+Node 20.12 eller nyere, Python 3.10 eller nyere, JDK 21 eller nyere for Java og Kotlin (`./gradlew` laster ned Gradle selv), eller Go 1.24 eller nyere. Alle fem har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
 
 ## Hva ligger her
 
@@ -51,6 +58,7 @@ node/src/agent.js        agentløkken, nisse.js og sjekk.js som i verkstedet
 python/                  det samme i Python
 java/                    det samme i Java, i src/main/java/nisseverksted/ (Verksted, Verktoyene, Agent, Nisse ...)
 kotlin/                  det samme i Kotlin, i src/main/kotlin/nisseverksted/
+go/                      det samme i Go: verksted.go, verktoyene.go, og agent/ med løkken
 ```
 
 ## Tre kunder
@@ -68,7 +76,7 @@ npm start -- "Jeg har møte med Fjellbekk kommune klokken 10 i dag om søknadspe
 npm start -- "Jeg har møte med Kveitevik Sjømat klokken 13 i dag om juleeksporten og det som gjenstår. Lag forberedelsessiden."
 ```
 
-Det samme går med `python main.py "..."` og `./gradlew run --args="..."`.
+Det samme går med `python main.py "..."`, `./gradlew run --args="..."` og `go run . "..."`.
 
 ## Hva er ferdig
 
@@ -120,6 +128,18 @@ val leveransenissen = Oppsett(
 
 // Legg den i verksmesterens verktøy:
 nisse("spor_leveransenissen", "Leser leveranseplanen: milepæler, datoer og hva som inngår. Gi den det du vil ha sjekket.", leveransenissen),
+```
+
+```go
+var leveransenissen = agent.Oppsett{
+	Navn:    "leveransenissen",
+	Ikon:    "🛷",
+	System:  "Du er leveransenissen. Du leser leveranseplanen og ...",
+	Verktoy: []agent.Verktoy{lesLeveranseplan},
+}
+
+// Legg den i verksmesterens verktøy:
+agent.Nisse("spor_leveransenissen", "Leser leveranseplanen: milepæler, datoer og hva som inngår. Gi den det du vil ha sjekket.", leveransenissen),
 ```
 
 Nissen ser bare oppdraget. Skal den sjekke tre løfter, må de tre løftene stå i oppdraget.
