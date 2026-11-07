@@ -1,6 +1,7 @@
 ---
 id: R03
 dato: 2026-05-07
+kunde: Glitreheim Fjernvarme AS
 type: kundemøte
 tittel: Demo av forbruksgrafen
 deltakere: Marit Granstrøm (Glitreheim), Eirik Stjernholm (Glitreheim), Anne Kanelberg (Glitreheim), Bjørn Bjelland, Mads Mosegran

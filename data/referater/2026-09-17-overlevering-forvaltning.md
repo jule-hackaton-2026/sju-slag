@@ -1,6 +1,7 @@
 ---
 id: R08
 dato: 2026-09-17
+kunde: Glitreheim Fjernvarme AS
 type: internt
 tittel: Overlevering til forvaltning
 deltakere: Bjørn Bjelland, Even Eikenes, Tiril Tinde, Mads Mosegran

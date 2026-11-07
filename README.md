@@ -4,6 +4,8 @@
 
 Det er torsdag 10. desember, og om en time skal du i møte med Glitreheim Fjernvarme. Sist du snakket med dem var i august. Det kunden husker, er hva vi lovet. Det sakene viser, er hva som faktisk er levert. Bygg verkstedet som leser referatene, sakene og leveranseplanen og setter sammen én side før møtet: bakgrunn, åpne punkter, lovet mot levert og forslag til agenda. Sju slag er tradisjon, tre holder.
 
+Samme dag har du møte med to andre kunder: Fjellbekk kommune klokken 10 og Kveitevik Sjømat klokken 13. Dataene for alle tre ligger i repoet. Et verksted som bare virker på Glitreheim, har lært eksempelet, ikke oppgaven.
+
 Hele oppgaveteksten, med de tre nivåene, står på infosiden.
 
 ## Kom i gang
@@ -28,19 +30,45 @@ python main.py
 python main.py "Møte med Glitreheim Fjernvarme om fakturaarkivet"
 ```
 
-Node 20.12 eller nyere, eller Python 3.10 eller nyere. Node og Python har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
+```bash
+cd java                             # eller cd kotlin, med de samme kommandoene
+./gradlew sjekk                     # gradlew.bat på Windows
+./gradlew run
+./gradlew run --args="Møte med Glitreheim Fjernvarme om fakturaarkivet"
+```
+
+Node 20.12 eller nyere, Python 3.10 eller nyere, eller JDK 21 eller nyere for Java og Kotlin (`./gradlew` laster ned Gradle selv). Alle fire har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
 
 ## Hva ligger her
 
 ```
-data/referater/          møtereferater fra mars til november, kundemøter og interne (alt oppdiktet)
-data/saker.json          sakene fra saksverktøyet, med status og kommentarer
-data/leveranseplan.json  milepælene i leveranseplanen
+data/referater/          møtereferater for tre kunder, kundemøter og interne, med kunde i toppen (alt oppdiktet)
+data/saker.json          sakene fra saksverktøyet for alle kundene, med status og kommentarer
+data/leveranseplan.json  én leveranseplan per kunde, med milepælene
 node/src/verksted.js     verksmesteren og nissene
 node/src/verktoy.js      verktøyene på dataene
 node/src/agent.js        agentløkken, nisse.js og sjekk.js som i verkstedet
 python/                  det samme i Python
+java/                    det samme i Java, i src/main/java/nisseverksted/ (Verksted, Verktoyene, Agent, Nisse ...)
+kotlin/                  det samme i Kotlin, i src/main/kotlin/nisseverksted/
 ```
+
+## Tre kunder
+
+| Kunde | Prosjekt | Møtet i dag |
+|---|---|---|
+| Glitreheim Fjernvarme AS | Kundeportal for fjernvarme | kl. 14, status og planen for 2027 |
+| Fjellbekk kommune | Skoleskyss på nett | kl. 10, søknadsperioden som åpner 1. februar |
+| Kveitevik Sjømat AS | Sporbarhet fra mottak til eksport | kl. 13, juleeksporten og det som gjenstår |
+
+`les_referater`, `sok_i_referater` og `les_leveranseplan` tar `kunde` (hele navnet eller en del av det). Uten `kunde` får du alle kundene, og det er lett å blande dem. Det gjelder `hent_saker` også.
+
+```bash
+npm start -- "Jeg har møte med Fjellbekk kommune klokken 10 i dag om søknadsperioden for skoleskyss som åpner 1. februar. Lag forberedelsessiden."
+npm start -- "Jeg har møte med Kveitevik Sjømat klokken 13 i dag om juleeksporten og det som gjenstår. Lag forberedelsessiden."
+```
+
+Det samme går med `python main.py "..."` og `./gradlew run --args="..."`.
 
 ## Hva er ferdig
 
@@ -69,6 +97,29 @@ nisse('spor_leveransenissen', 'Leser leveranseplanen: milepæler, datoer og hva 
 
 ```python
 nisse("spor_leveransenissen", "Leser leveranseplanen: milepæler, datoer og hva som inngår. Gi den det du vil ha sjekket.", **leveransenissen)
+```
+
+```java
+static final Oppsett leveransenissen = new Oppsett(
+        "leveransenissen",
+        "🛷",
+        "Du er leveransenissen. Du leser leveranseplanen og ...",
+        List.of(lesLeveranseplan));
+
+// Legg den i verksmesterens verktøy:
+nisse("spor_leveransenissen", "Leser leveranseplanen: milepæler, datoer og hva som inngår. Gi den det du vil ha sjekket.", leveransenissen),
+```
+
+```kotlin
+val leveransenissen = Oppsett(
+    navn = "leveransenissen",
+    ikon = "🛷",
+    system = "Du er leveransenissen. Du leser leveranseplanen og ...",
+    verktøy = listOf(lesLeveranseplan),
+)
+
+// Legg den i verksmesterens verktøy:
+nisse("spor_leveransenissen", "Leser leveranseplanen: milepæler, datoer og hva som inngår. Gi den det du vil ha sjekket.", leveransenissen),
 ```
 
 Nissen ser bare oppdraget. Skal den sjekke tre løfter, må de tre løftene stå i oppdraget.

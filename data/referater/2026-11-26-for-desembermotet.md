@@ -1,6 +1,7 @@
 ---
 id: R10
 dato: 2026-11-26
+kunde: Glitreheim Fjernvarme AS
 type: internt
 tittel: Før desembermøtet med Glitreheim
 deltakere: Bjørn Bjelland, Sigrid Kveldsol, Even Eikenes

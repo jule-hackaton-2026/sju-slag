@@ -1,6 +1,7 @@
 ---
 id: R09
 dato: 2026-10-08
+kunde: Glitreheim Fjernvarme AS
 type: internt
 tittel: Feil i forbruksgrafen for kunder med to målere
 deltakere: Bjørn Bjelland, Mads Mosegran, Even Eikenes

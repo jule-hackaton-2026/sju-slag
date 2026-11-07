@@ -1,6 +1,7 @@
 ---
 id: R02
 dato: 2026-04-16
+kunde: Glitreheim Fjernvarme AS
 type: kundemøte
 tittel: Statusmøte april
 deltakere: Marit Granstrøm (Glitreheim), Eirik Stjernholm (Glitreheim), Per Vinterlid (Glitreheim), Bjørn Bjelland, Tiril Tinde

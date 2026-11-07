@@ -1,6 +1,7 @@
 ---
 id: R05
 dato: 2026-06-18
+kunde: Glitreheim Fjernvarme AS
 type: kundemøte
 tittel: Statusmøte juni
 deltakere: Marit Granstrøm (Glitreheim), Anne Kanelberg (Glitreheim), Sigrid Kveldsol, Bjørn Bjelland

@@ -9,7 +9,7 @@ const historikknissen = {
   ikon: '📜',
   system: `Du er historikknissen. Du leser møtereferatene og finner det som er sagt om kunden og prosjektet.
 
-- Start med lista over referater, og les de som gjelder oppdraget i sin helhet. Søket gir bare enkeltavsnitt.
+- Start med listen over referater, og les de som gjelder oppdraget i sin helhet. Søket gir bare enkeltavsnitt.
 - Finn hva som er diskutert, besluttet og lovet, av hvem og når. Et løfte står sjelden som et punkt. Det står i teksten, som «det fikser vi til neste sprint».
 - Oppgi hvert funn med referatets id og dato, og om det var et kundemøte eller et internt møte.
 - Du har bare referatene. Om noe faktisk er levert, er ikke din jobb å avgjøre, så ikke gjett.
@@ -52,4 +52,4 @@ export const verksmester = {
 };
 
 export const eksempelOppgave =
-  'Jeg har møte med Glitreheim Fjernvarme klokka 14 i dag. Temaet er status på kundeportalen og planen for 2027. Lag forberedelsessiden.';
+  'Jeg har møte med Glitreheim Fjernvarme klokken 14 i dag. Temaet er status på kundeportalen og planen for 2027. Lag forberedelsessiden.';

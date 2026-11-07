@@ -1,69 +1,191 @@
-{
-  "prosjekt": "Kundeportal for fjernvarme",
-  "kunde": "Glitreheim Fjernvarme AS",
-  "prosjektleder": "Bjørn Bjelland",
-  "kundens_kontakt": "Marit Granstrøm <marit.granstrom@glitreheim.example>",
-  "milepæler": [
-    {
-      "id": "M1",
-      "navn": "Testmiljø og innlogging",
-      "planlagt": "2026-03-31",
-      "status": "levert",
-      "levert": "2026-03-27",
-      "oppdatert": "2026-03-30",
-      "inngår": ["Testmiljø", "Innlogging med BankID"]
-    },
-    {
-      "id": "M2",
-      "navn": "Go-live, første versjon",
-      "planlagt": "2026-08-17",
-      "status": "levert",
-      "levert": "2026-08-17",
-      "oppdatert": "2026-08-18",
-      "inngår": ["Forbruksgraf per time, dag og måned", "Mine avtaler", "Kontaktskjema til kundeservice"]
-    },
-    {
-      "id": "M3",
-      "navn": "Driftsvarsling",
-      "planlagt": "2026-09-15",
-      "status": "levert",
-      "levert": "2026-09-14",
-      "oppdatert": "2026-09-21",
-      "inngår": [
-        "Varsel på e-post ved driftsavbrudd",
-        "Varsel på SMS ved driftsavbrudd",
-        "Avbruddskart",
-        "Driftsoperatørrolle med tilgang til alle avbrudd"
-      ]
-    },
-    {
-      "id": "M4",
-      "navn": "Fakturaarkiv",
-      "planlagt": "2026-10-01",
-      "status": "i rute",
-      "levert": null,
-      "oppdatert": "2026-06-20",
-      "inngår": ["Fakturaer fem år tilbake", "Nedlasting som PDF", "Integrasjon mot økonomisystemet"]
-    },
-    {
-      "id": "M5",
-      "navn": "Selvbetjening 2",
-      "planlagt": "2027-03-15",
-      "status": "planlagt",
-      "levert": null,
-      "oppdatert": "2026-11-27",
-      "inngår": ["Flytting og eierskifte", "Endre fakturaadresse"],
-      "merknad": "Avhenger av budsjettet for 2027."
-    },
-    {
-      "id": "M6",
-      "navn": "Engelsk språkversjon",
-      "planlagt": "2027-04-30",
-      "status": "ikke startet",
-      "levert": null,
-      "oppdatert": "2026-06-20",
-      "inngår": ["Hele portalen på engelsk"],
-      "merknad": "Flyttet fra go-live etter statusmøtet 18. juni."
-    }
-  ]
-}
+[
+  {
+    "prosjekt": "Kundeportal for fjernvarme",
+    "kunde": "Glitreheim Fjernvarme AS",
+    "prosjektleder": "Bjørn Bjelland",
+    "kundens_kontakt": "Marit Granstrøm <marit.granstrom@glitreheim.example>",
+    "milepæler": [
+      {
+        "id": "M1",
+        "navn": "Testmiljø og innlogging",
+        "planlagt": "2026-03-31",
+        "status": "levert",
+        "levert": "2026-03-27",
+        "oppdatert": "2026-03-30",
+        "inngår": ["Testmiljø", "Innlogging med BankID"]
+      },
+      {
+        "id": "M2",
+        "navn": "Go-live, første versjon",
+        "planlagt": "2026-08-17",
+        "status": "levert",
+        "levert": "2026-08-17",
+        "oppdatert": "2026-08-18",
+        "inngår": [
+          "Forbruksgraf per time, dag og måned",
+          "Mine avtaler",
+          "Kontaktskjema til kundeservice"
+        ]
+      },
+      {
+        "id": "M3",
+        "navn": "Driftsvarsling",
+        "planlagt": "2026-09-15",
+        "status": "levert",
+        "levert": "2026-09-14",
+        "oppdatert": "2026-09-21",
+        "inngår": [
+          "Varsel på e-post ved driftsavbrudd",
+          "Varsel på SMS ved driftsavbrudd",
+          "Avbruddskart",
+          "Driftsoperatørrolle med tilgang til alle avbrudd"
+        ]
+      },
+      {
+        "id": "M4",
+        "navn": "Fakturaarkiv",
+        "planlagt": "2026-10-01",
+        "status": "i rute",
+        "levert": null,
+        "oppdatert": "2026-06-20",
+        "inngår": [
+          "Fakturaer fem år tilbake",
+          "Nedlasting som PDF",
+          "Integrasjon mot økonomisystemet"
+        ]
+      },
+      {
+        "id": "M5",
+        "navn": "Selvbetjening 2",
+        "planlagt": "2027-03-15",
+        "status": "planlagt",
+        "levert": null,
+        "oppdatert": "2026-11-27",
+        "inngår": ["Flytting og eierskifte", "Endre fakturaadresse"],
+        "merknad": "Avhenger av budsjettet for 2027."
+      },
+      {
+        "id": "M6",
+        "navn": "Engelsk språkversjon",
+        "planlagt": "2027-04-30",
+        "status": "ikke startet",
+        "levert": null,
+        "oppdatert": "2026-06-20",
+        "inngår": ["Hele portalen på engelsk"],
+        "merknad": "Flyttet fra go-live etter statusmøtet 18. juni."
+      }
+    ]
+  },
+  {
+    "prosjekt": "Skoleskyss på nett",
+    "kunde": "Fjellbekk kommune",
+    "prosjektleder": "Torstein Tjørnhol",
+    "kundens_kontakt": "Ingunn Fossmark <ingunn.fossmark@fjellbekk.example>",
+    "milepæler": [
+      {
+        "id": "M1",
+        "navn": "Søknadsskjema og innlogging",
+        "planlagt": "2026-05-29",
+        "status": "levert",
+        "levert": "2026-05-27",
+        "oppdatert": "2026-05-28",
+        "inngår": ["Søknadsskjema på nett", "Innlogging med ID-porten"]
+      },
+      {
+        "id": "M2",
+        "navn": "Go-live med automatisk vurdering",
+        "planlagt": "2026-06-15",
+        "status": "levert",
+        "levert": "2026-06-15",
+        "oppdatert": "2026-06-16",
+        "inngår": [
+          "Automatisk vurdering av avstand for alle adresser",
+          "Vedtaksbrev",
+          "Saksbehandlerflate for manuell vurdering"
+        ]
+      },
+      {
+        "id": "M3",
+        "navn": "Vedtak i digital postkasse",
+        "planlagt": "2026-09-01",
+        "status": "forsinket",
+        "levert": null,
+        "oppdatert": "2026-10-20",
+        "inngår": ["Vedtaket sendes til foresattes digitale postkasse"],
+        "merknad": "Venter på kommunens avtale for digital post."
+      },
+      {
+        "id": "M4",
+        "navn": "Nynorsk",
+        "planlagt": "2026-06-15",
+        "status": "i rute",
+        "levert": null,
+        "oppdatert": "2026-05-20",
+        "inngår": ["Skjema på nynorsk", "Vedtaksbrev på nynorsk"]
+      },
+      {
+        "id": "M5",
+        "navn": "Elevlister til busselskapet",
+        "planlagt": "2027-06-01",
+        "status": "planlagt",
+        "levert": null,
+        "oppdatert": "2026-12-01",
+        "inngår": ["Lister per rute og skole"],
+        "merknad": "Avhenger av forvaltningsavtalen for 2027."
+      }
+    ]
+  },
+  {
+    "prosjekt": "Sporbarhet fra mottak til eksport",
+    "kunde": "Kveitevik Sjømat AS",
+    "prosjektleder": "Hanne Hesthamar",
+    "kundens_kontakt": "Arild Sætre <arild.saetre@kveitevik.example>",
+    "milepæler": [
+      {
+        "id": "M1",
+        "navn": "Mottak og lager",
+        "planlagt": "2026-10-26",
+        "status": "levert",
+        "levert": "2026-10-26",
+        "oppdatert": "2026-10-27",
+        "inngår": [
+          "Mottaksapp på nettbrett",
+          "Registrering per parti",
+          "Lageroversikt per kjølelager"
+        ]
+      },
+      {
+        "id": "M2",
+        "navn": "Eksportdokumenter",
+        "planlagt": "2026-10-26",
+        "status": "levert",
+        "levert": "2026-10-26",
+        "oppdatert": "2026-10-27",
+        "inngår": [
+          "Pakkliste",
+          "Temperaturlogg fra kjølelageret som vedlegg",
+          "Dokumenter på engelsk"
+        ]
+      },
+      {
+        "id": "M3",
+        "navn": "Integrasjon mot regnskapssystemet",
+        "planlagt": "2026-12-01",
+        "status": "i rute",
+        "levert": null,
+        "oppdatert": "2026-10-22",
+        "inngår": ["Fakturagrunnlag per forsendelse", "Avstemming mot mottak"]
+      },
+      {
+        "id": "M4",
+        "navn": "Fase 2: kvoteoversikt",
+        "planlagt": "2027-04-01",
+        "status": "planlagt",
+        "levert": null,
+        "oppdatert": "2026-12-02",
+        "inngår": ["Kvoteoversikt per båt"],
+        "merknad": "Avhenger av tilbudet for fase 2."
+      }
+    ]
+  }
+]

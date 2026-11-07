@@ -686,5 +686,813 @@
         "tekst": "Kundeservice er stengt 24. til 27. desember og 31. desember til 1. januar. Kan vi få et banner på forsiden?"
       }
     ]
+  },
+  {
+    "id": "FB-1",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Søknadsskjema på nett",
+    "status": "løst",
+    "opprettet": "2026-02-12",
+    "oppdatert": "2026-05-27",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-05-27",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Skjemaet er i produksjon. Liv har testet alle feltene."
+      }
+    ]
+  },
+  {
+    "id": "FB-2",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Innlogging med ID-porten",
+    "status": "løst",
+    "opprettet": "2026-02-12",
+    "oppdatert": "2026-05-20",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-05-20",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Virker i test og produksjon."
+      }
+    ]
+  },
+  {
+    "id": "FB-3",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Avstandsberegning fra adresseregisteret",
+    "status": "løst",
+    "opprettet": "2026-02-12",
+    "oppdatert": "2026-06-05",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-05",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Virker for veiadresser. Korteste gangvei langs veinettet, som i forskriften."
+      }
+    ]
+  },
+  {
+    "id": "FB-4",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Vedtaksbrev fra mal",
+    "status": "løst",
+    "opprettet": "2026-02-12",
+    "oppdatert": "2026-06-10",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-10",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Innvilget og avslag, med begrunnelse og klagefrist."
+      }
+    ]
+  },
+  {
+    "id": "FB-5",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Saksbehandlerflate for manuell vurdering",
+    "status": "løst",
+    "opprettet": "2026-02-12",
+    "oppdatert": "2026-06-10",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-10",
+        "fra": "Liv Brattebø",
+        "tekst": "Ser bra ut. Jeg får det jeg trenger for farlig skolevei."
+      }
+    ]
+  },
+  {
+    "id": "FB-6",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Nynorsk i skjema og vedtaksbrev",
+    "status": "i arbeid",
+    "opprettet": "2026-03-20",
+    "oppdatert": "2026-12-01",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Ingunn Fossmark",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-05-06",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Oversettelsen er bestilt. Brevmalene finnes på begge målformer."
+      },
+      {
+        "dato": "2026-06-11",
+        "fra": "Torstein Tjørnhol",
+        "tekst": "Ingunn har bestemt at første versjon går på bokmål. Nynorsk skal være klart før søknadsperioden 1. februar."
+      },
+      {
+        "dato": "2026-12-01",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Oversettelsen er ferdig. Legges inn etter kodefrysen, klar til test 15. januar."
+      }
+    ]
+  },
+  {
+    "id": "FB-7",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Vedtak til digital postkasse",
+    "status": "venter på kunde",
+    "opprettet": "2026-03-20",
+    "oppdatert": "2026-11-12",
+    "ansvarlig": "Torstein Tjørnhol",
+    "meldt_av": "Ingunn Fossmark",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-11",
+        "fra": "Torstein Tjørnhol",
+        "tekst": "Knut har fått tilbud på tilkobling fra kommunens leverandør for digital post."
+      },
+      {
+        "dato": "2026-09-24",
+        "fra": "Torstein Tjørnhol",
+        "tekst": "Tilbudet er ikke godkjent. Ingunn tar det med kommunalsjefen."
+      },
+      {
+        "dato": "2026-11-12",
+        "fra": "Torstein Tjørnhol",
+        "tekst": "Purret Knut igjen. Vi kan ikke gjøre mer før kommunen har avtalen på plass."
+      }
+    ]
+  },
+  {
+    "id": "FB-8",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Kart over skoleveien i saksbehandlerflaten",
+    "status": "løst",
+    "opprettet": "2026-04-02",
+    "oppdatert": "2026-06-12",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Liv Brattebø",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-12",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Kartet viser gangveien og avstanden som er brukt."
+      }
+    ]
+  },
+  {
+    "id": "FB-9",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Avstand for adresser med bare gårds- og bruksnummer",
+    "status": "i arbeid",
+    "opprettet": "2026-05-06",
+    "oppdatert": "2026-12-01",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Kristoffer Krokeide",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-05-06",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Rundt 140 elever i Indre Fjellbekk. Adresseregisteret har ikke punkt på veinettet for dem. Går til manuell behandling i første versjon."
+      },
+      {
+        "dato": "2026-10-15",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Startet på koblingen mot matrikkelen."
+      },
+      {
+        "dato": "2026-12-01",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Venter på tilgang fra kartleverandøren gjennom Knut. Trolig januar, men usikkert."
+      }
+    ]
+  },
+  {
+    "id": "FB-10",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Foreldre i Indre Fjellbekk venter lenge på svar",
+    "status": "åpen",
+    "opprettet": "2026-09-24",
+    "oppdatert": "2026-09-24",
+    "ansvarlig": "Torstein Tjørnhol",
+    "meldt_av": "Liv Brattebø",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-24",
+        "fra": "Liv Brattebø",
+        "tekst": "Flere foreldre har ringt. Noen ventet nesten tre uker på vedtak, mens andre fikk svar samme dag."
+      }
+    ]
+  },
+  {
+    "id": "FB-11",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Statistikk over søknader per skole",
+    "status": "løst",
+    "opprettet": "2026-08-20",
+    "oppdatert": "2026-09-10",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Ingunn Fossmark",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-10",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Rapporten ligger under Statistikk. Ingunn har tilgang."
+      }
+    ]
+  },
+  {
+    "id": "FB-12",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Feil skolekrets for to adresser i Fjellbekk sentrum",
+    "status": "løst",
+    "opprettet": "2026-08-18",
+    "oppdatert": "2026-08-20",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Liv Brattebø",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-08-20",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Rettet i kretsgrensene. De to søknadene er vurdert på nytt."
+      }
+    ]
+  },
+  {
+    "id": "FB-13",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Påminnelse til foreldre som ikke har fullført søknaden",
+    "status": "åpen",
+    "opprettet": "2026-10-02",
+    "oppdatert": "2026-10-02",
+    "ansvarlig": "Torstein Tjørnhol",
+    "meldt_av": "Ingunn Fossmark",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-02",
+        "fra": "Ingunn Fossmark",
+        "tekst": "Kan foreldre få en påminnelse etter tre dager? Mange begynner og glemmer å sende."
+      }
+    ]
+  },
+  {
+    "id": "FB-14",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Feil klagefrist i vedtaksbrev",
+    "status": "løst",
+    "opprettet": "2026-09-09",
+    "oppdatert": "2026-10-15",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Kristoffer Krokeide",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-09-09",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Malen sa to uker. Riktig er tre. Rettet i dag. 412 vedtak er sendt med feil frist, 37 av dem er avslag."
+      },
+      {
+        "dato": "2026-10-15",
+        "fra": "Torstein Tjørnhol",
+        "tekst": "Ikke meldt til kommunen ennå. Se referatet fra 15. oktober."
+      }
+    ]
+  },
+  {
+    "id": "FB-15",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Elevlister til busselskapet",
+    "status": "åpen",
+    "opprettet": "2026-11-30",
+    "oppdatert": "2026-11-30",
+    "ansvarlig": "Torstein Tjørnhol",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-30",
+        "fra": "Torstein Tjørnhol",
+        "tekst": "Busselskapet trenger lister per rute før skolestart. Egen milepæl, avhenger av forvaltningsavtalen."
+      }
+    ]
+  },
+  {
+    "id": "FB-16",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Rektorene ser søknadene fra sin skole",
+    "status": "løst",
+    "opprettet": "2026-06-20",
+    "oppdatert": "2026-08-10",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Ingunn Fossmark",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-08-10",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Tilgang per skole. Alle sju rektorene har fått tilgang."
+      }
+    ]
+  },
+  {
+    "id": "FB-17",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Universell utforming av skjemaet",
+    "status": "løst",
+    "opprettet": "2026-02-12",
+    "oppdatert": "2026-06-08",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Torstein Tjørnhol",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-06-08",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Testet med skjermleser og tastatur. Ingen feil av betydning."
+      }
+    ]
+  },
+  {
+    "id": "FB-18",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Tidsavbrudd i ID-porten på mobil",
+    "status": "løst",
+    "opprettet": "2026-08-28",
+    "oppdatert": "2026-09-03",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Liv Brattebø",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-03",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Økt tidsgrensen. Ingen nye meldinger."
+      }
+    ]
+  },
+  {
+    "id": "FB-19",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Forvaltningstimer høsten 2026",
+    "status": "i arbeid",
+    "opprettet": "2026-06-16",
+    "oppdatert": "2026-12-01",
+    "ansvarlig": "Sigrid Kveldsol",
+    "meldt_av": "Sigrid Kveldsol",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-12-01",
+        "fra": "Sigrid Kveldsol",
+        "tekst": "Brukt 52 av 80 timer. Tilbud for 2027 kommer."
+      }
+    ]
+  },
+  {
+    "id": "FB-20",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Hjelpetekst om farlig skolevei",
+    "status": "venter på kunde",
+    "opprettet": "2026-05-15",
+    "oppdatert": "2026-10-01",
+    "ansvarlig": "Kristoffer Krokeide",
+    "meldt_av": "Liv Brattebø",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-05-15",
+        "fra": "Liv Brattebø",
+        "tekst": "Jeg skriver teksten."
+      },
+      {
+        "dato": "2026-10-01",
+        "fra": "Kristoffer Krokeide",
+        "tekst": "Purret Liv. Bruker den gamle teksten til vi får ny."
+      }
+    ]
+  },
+  {
+    "id": "FB-21",
+    "kunde": "Fjellbekk kommune",
+    "tittel": "Søknad uten innlogging",
+    "status": "avvist",
+    "opprettet": "2026-03-19",
+    "oppdatert": "2026-03-25",
+    "ansvarlig": "Torstein Tjørnhol",
+    "meldt_av": "Liv Brattebø",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-03-25",
+        "fra": "Ingunn Fossmark",
+        "tekst": "Kommunen krever innlogging for søknader med personopplysninger."
+      }
+    ]
+  },
+  {
+    "id": "KV-1",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Registrering per parti ved mottak",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-10-20",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-20",
+        "fra": "Jostein Juvik",
+        "tekst": "Parti, båt, art, vekt og tidspunkt. Klar til go-live."
+      }
+    ]
+  },
+  {
+    "id": "KV-2",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Mottaksapp på håndterminal med strekkodeleser",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-10-15",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-08-19",
+        "fra": "Hanne Hesthamar",
+        "tekst": "Erstatter nettbrett. Avtalt med Mons og Arild i statusmøtet."
+      },
+      {
+        "dato": "2026-10-15",
+        "fra": "Jostein Juvik",
+        "tekst": "Testet på alle seks håndterminalene i mottaket."
+      }
+    ]
+  },
+  {
+    "id": "KV-3",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Lageroversikt per kjølelager",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-10-10",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-10",
+        "fra": "Jostein Juvik",
+        "tekst": "Viser partiene i lager 1 og lager 2, med plassering."
+      }
+    ]
+  },
+  {
+    "id": "KV-4",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Temperatur fra sensorene i lager 1",
+    "status": "løst",
+    "opprettet": "2026-08-20",
+    "oppdatert": "2026-10-01",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-01",
+        "fra": "Jostein Juvik",
+        "tekst": "Hentes hvert femte minutt fra sensorenes API."
+      }
+    ]
+  },
+  {
+    "id": "KV-5",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Gateway for sensorene i lager 2",
+    "status": "i arbeid",
+    "opprettet": "2026-09-16",
+    "oppdatert": "2026-12-02",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Jostein Juvik",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-09-16",
+        "fra": "Jostein Juvik",
+        "tekst": "Sensorene i lager 2 logger bare lokalt. Bestilt gateway fra sensorleverandøren."
+      },
+      {
+        "dato": "2026-11-05",
+        "fra": "Jostein Juvik",
+        "tekst": "Ikke levert. Ny dato fra leverandøren: 20. november."
+      },
+      {
+        "dato": "2026-12-02",
+        "fra": "Jostein Juvik",
+        "tekst": "Ikke kommet. Leverandøren sier før jul, men den var lovet til 20. november også. Fire forsendelser fra lager 2 har gått uten logg."
+      }
+    ]
+  },
+  {
+    "id": "KV-6",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Eksportdokumenter med pakkliste og temperaturlogg",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-10-22",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-22",
+        "fra": "Jostein Juvik",
+        "tekst": "Testforsendelse godkjent av Synnøve."
+      }
+    ]
+  },
+  {
+    "id": "KV-7",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Temperaturlogg mangler på forsendelser fra lager 2",
+    "status": "åpen",
+    "opprettet": "2026-10-30",
+    "oppdatert": "2026-12-07",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Mons Brakstad",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-30",
+        "fra": "Mons Brakstad",
+        "tekst": "Loggen er tom for alt som går fra lager 2. Vi legger ved et håndskrevet skjema."
+      },
+      {
+        "dato": "2026-12-04",
+        "fra": "Jostein Juvik",
+        "tekst": "Venter på utstyr fra sensorleverandøren."
+      },
+      {
+        "dato": "2026-12-07",
+        "fra": "Mons Brakstad",
+        "tekst": "Juleeksporten er i gang. Fire forsendelser fra lager 2 har gått med håndskrevet skjema i stedet for logg. To kjøpere har spurt etter den."
+      }
+    ]
+  },
+  {
+    "id": "KV-8",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Excel-eksport av mottak",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-10-20",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Arild Sætre",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-20",
+        "fra": "Jostein Juvik",
+        "tekst": "Levert. Arild har testet og er fornøyd."
+      }
+    ]
+  },
+  {
+    "id": "KV-9",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Integrasjon mot regnskapssystemet",
+    "status": "i arbeid",
+    "opprettet": "2026-09-16",
+    "oppdatert": "2026-10-22",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-22",
+        "fra": "Jostein Juvik",
+        "tekst": "Halvveis. I rute til 1. desember."
+      }
+    ]
+  },
+  {
+    "id": "KV-10",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Opplæring i mottaket",
+    "status": "løst",
+    "opprettet": "2026-09-16",
+    "oppdatert": "2026-10-22",
+    "ansvarlig": "Hanne Hesthamar",
+    "meldt_av": "Mons Brakstad",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-22",
+        "fra": "Hanne Hesthamar",
+        "tekst": "Holdt 22. oktober for dagskiftet, tolv deltakere."
+      }
+    ]
+  },
+  {
+    "id": "KV-11",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Strekkodeetiketter per parti",
+    "status": "løst",
+    "opprettet": "2026-07-01",
+    "oppdatert": "2026-10-05",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Mons Brakstad",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-05",
+        "fra": "Jostein Juvik",
+        "tekst": "Etikettene skrives ut ved mottaket."
+      }
+    ]
+  },
+  {
+    "id": "KV-12",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Feil vekt når et parti registreres to ganger",
+    "status": "løst",
+    "opprettet": "2026-11-02",
+    "oppdatert": "2026-11-10",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Mons Brakstad",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-10",
+        "fra": "Jostein Juvik",
+        "tekst": "Dobbeltregistrering stoppes nå. Tre partier er rettet for hånd."
+      }
+    ]
+  },
+  {
+    "id": "KV-13",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Lesetilgang for revisor",
+    "status": "løst",
+    "opprettet": "2026-10-28",
+    "oppdatert": "2026-11-02",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Synnøve Kvalvik",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-02",
+        "fra": "Jostein Juvik",
+        "tekst": "Revisoren har egen bruker med lesetilgang."
+      }
+    ]
+  },
+  {
+    "id": "KV-14",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Eksportdokumenter på engelsk",
+    "status": "løst",
+    "opprettet": "2026-06-05",
+    "oppdatert": "2026-10-20",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Hanne Hesthamar",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-10-20",
+        "fra": "Jostein Juvik",
+        "tekst": "Alle dokumentene kan lages på engelsk."
+      }
+    ]
+  },
+  {
+    "id": "KV-15",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Nytt API hos regnskapsleverandøren",
+    "status": "i arbeid",
+    "opprettet": "2026-11-19",
+    "oppdatert": "2026-11-25",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Jostein Juvik",
+    "synlig_for_kunde": false,
+    "kommentarer": [
+      {
+        "dato": "2026-11-19",
+        "fra": "Jostein Juvik",
+        "tekst": "Leverandøren byttet API 9. november uten å varsle. Det gamle slutter ved nyttår. Integrasjonen skrives på nytt. Ny dato 15. februar. Fast pris, så det er vår kostnad."
+      },
+      {
+        "dato": "2026-11-25",
+        "fra": "Hanne Hesthamar",
+        "tekst": "Arild er ikke informert. Tas i desembermøtet, med forslag om å føre fakturaene for hånd frem til 15. februar."
+      }
+    ]
+  },
+  {
+    "id": "KV-16",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Varsel når temperaturen i et lager går over fire grader",
+    "status": "åpen",
+    "opprettet": "2026-11-05",
+    "oppdatert": "2026-11-05",
+    "ansvarlig": "Hanne Hesthamar",
+    "meldt_av": "Synnøve Kvalvik",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-05",
+        "fra": "Hanne Hesthamar",
+        "tekst": "Ikke med i avtalen. Tas med som ønske."
+      }
+    ]
+  },
+  {
+    "id": "KV-17",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Kvoteoversikt per båt",
+    "status": "åpen",
+    "opprettet": "2026-12-02",
+    "oppdatert": "2026-12-02",
+    "ansvarlig": "Hanne Hesthamar",
+    "meldt_av": "Arild Sætre",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-12-02",
+        "fra": "Hanne Hesthamar",
+        "tekst": "Fase 2. Tilbud kommer."
+      }
+    ]
+  },
+  {
+    "id": "KV-18",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Treg lageroversikt på håndterminalene",
+    "status": "løst",
+    "opprettet": "2026-11-06",
+    "oppdatert": "2026-11-12",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Mons Brakstad",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-12",
+        "fra": "Jostein Juvik",
+        "tekst": "Lastes nå på under to sekunder."
+      }
+    ]
+  },
+  {
+    "id": "KV-19",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Sporingsrapport for revisjonen",
+    "status": "løst",
+    "opprettet": "2026-10-28",
+    "oppdatert": "2026-11-20",
+    "ansvarlig": "Jostein Juvik",
+    "meldt_av": "Synnøve Kvalvik",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-11-20",
+        "fra": "Jostein Juvik",
+        "tekst": "Viser et parti fra båt til kjøper, med lager og forsendelse."
+      }
+    ]
+  },
+  {
+    "id": "KV-20",
+    "kunde": "Kveitevik Sjømat AS",
+    "tittel": "Innlogging uten passord på håndterminalene",
+    "status": "avvist",
+    "opprettet": "2026-09-20",
+    "oppdatert": "2026-09-30",
+    "ansvarlig": "Hanne Hesthamar",
+    "meldt_av": "Mons Brakstad",
+    "synlig_for_kunde": true,
+    "kommentarer": [
+      {
+        "dato": "2026-09-30",
+        "fra": "Hanne Hesthamar",
+        "tekst": "Avvist av sikkerhetshensyn. Brukerne logger inn med kode på fire siffer i stedet."
+      }
+    ]
   }
 ]

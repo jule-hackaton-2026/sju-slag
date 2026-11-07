@@ -1,6 +1,7 @@
 ---
 id: R04
 dato: 2026-06-04
+kunde: Glitreheim Fjernvarme AS
 type: kundemøte
 tittel: Workshop med driftssentralen
 deltakere: Per Vinterlid (Glitreheim), Marit Granstrøm (Glitreheim), Eirik Stjernholm (Glitreheim), Bjørn Bjelland, Even Eikenes, Tiril Tinde

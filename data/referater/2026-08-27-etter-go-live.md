@@ -1,6 +1,7 @@
 ---
 id: R07
 dato: 2026-08-27
+kunde: Glitreheim Fjernvarme AS
 type: kundemøte
 tittel: Ti dager etter go-live
 deltakere: Marit Granstrøm (Glitreheim), Eirik Stjernholm (Glitreheim), Per Vinterlid (Glitreheim), Anne Kanelberg (Glitreheim), Sigrid Kveldsol, Bjørn Bjelland, Tiril Tinde
@@ -8,7 +9,7 @@ deltakere: Marit Granstrøm (Glitreheim), Eirik Stjernholm (Glitreheim), Per Vin
 
 # Ti dager etter go-live
 
-Go-live 17. august gikk uten store problemer. 6 200 kunder logget inn den første uka, og Anne merker allerede færre samtaler om forbruk. Eirik sa at forsiden er merkbart raskere enn den gamle løsningen.
+Go-live 17. august gikk uten store problemer. 6 200 kunder logget inn den første uken, og Anne merker allerede færre samtaler om forbruk. Eirik sa at forsiden er merkbart raskere enn den gamle løsningen.
 
 Varsling: Bjørn sa at varslingen ved driftsavbrudd er levert, på e-post og SMS, og at driftssentralen får opplæring i september. Per var fornøyd. Han hadde gruet seg til vinteren.
 
